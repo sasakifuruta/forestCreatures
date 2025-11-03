@@ -25,8 +25,7 @@ const Edit = () => (
                                 <input
                                     type="text"
                                     placeholder="例: カワセミ"
-                                    className="w-full px-4 py-3 border border-gray-300 rounded-xl 
-                                             focus:outline-none focus:ring-2 focus:ring-green-400"
+                                    className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-green-400"
                                 />
                             </div>
                             <div>
@@ -34,8 +33,7 @@ const Edit = () => (
                                 <input
                                     type="text"
                                     placeholder="例: Alcedo atthis"
-                                    className="w-full px-4 py-3 border border-gray-300 rounded-xl 
-                                             focus:outline-none focus:ring-2 focus:ring-green-400"
+                                    className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-green-400"
                                 />
                             </div>
                         </div>
@@ -46,20 +44,11 @@ const Edit = () => (
                             <Camera className="mr-2" size={20} />
                             写真
                         </h3>
-                        <div className="border-2 border-dashed border-gray-300 rounded-xl p-8 
-                                      text-center hover:border-green-400 transition-colors cursor-pointer">
+                        <div className="border-2 border-dashed border-gray-300 rounded-xl p-8 text-center hover:border-green-400 transition-colors cursor-pointer">
                             <Upload size={48} className="mx-auto text-gray-400 mb-4" />
-                            <p className="text-lg font-medium text-gray-600 mb-2">
-                                写真をアップロード
-                            </p>
-                            <p className="text-sm text-gray-500 mb-4">
-                                クリックまたはドラッグ＆ドロップで写真を追加
-                            </p>
-                            <button 
-                                type="button" 
-                                className="px-6 py-2 bg-green-500 hover:bg-green-600 
-                                         text-white rounded-lg font-medium"
-                            >
+                            <p className="text-lg font-medium text-gray-600 mb-2">写真をアップロード</p>
+                            <p className="text-sm text-gray-500 mb-4">クリックまたはドラッグ＆ドロップで写真を追加</p>
+                            <button type="button" className="px-6 py-2 bg-green-500 hover:bg-green-600 text-white rounded-lg font-medium">
                                 ファイルを選択
                             </button>
                         </div>
@@ -69,15 +58,13 @@ const Edit = () => (
                         <button
                             type="button"
                             onClick={() => setCurrentScreen('search-results')}
-                            className="px-6 py-3 border border-gray-300 text-gray-700 rounded-xl 
-                                     hover:bg-gray-50 font-medium"
+                            className="px-6 py-3 border border-gray-300 text-gray-700 rounded-xl hover:bg-gray-50 font-medium"
                         >
                             キャンセル
                         </button>
                         <button
                             type="submit"
-                            className="px-8 py-3 bg-green-500 hover:bg-green-600 
-                                     text-white rounded-xl font-medium"
+                            className="px-8 py-3 bg-green-500 hover:bg-green-600 text-white rounded-xl font-medium"
                         >
                             <Save className="inline mr-2" size={18} />
                             登録する
