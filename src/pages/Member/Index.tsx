@@ -37,18 +37,11 @@ const Index = () => (
                                 </div>
                             </div>
                             <div className="flex items-center gap-4">
-                                <span 
-                                    className={`px-3 py-1 rounded-full text-xs font-medium 
-                                              ${member.status === 'アクティブ' 
-                                                ? 'bg-green-100 text-green-800' 
-                                                : 'bg-gray-100 text-gray-600'
-                                              }`}
-                                >
+                                <span className={`px-3 py-1 rounded-full text-xs font-medium ${member.status === 'アクティブ' ? 'bg-green-100 text-green-800' : 'bg-gray-100 text-gray-600'
+                                    }`}>
                                     {member.status}
                                 </span>
-                                <span className="text-sm text-gray-500">
-                                    {member.lastLogin}
-                                </span>
+                                <span className="text-sm text-gray-500">{member.lastLogin}</span>
                                 <button className="p-2 hover:bg-gray-100 rounded-lg">
                                     <Edit3 size={16} className="text-gray-600" />
                                 </button>

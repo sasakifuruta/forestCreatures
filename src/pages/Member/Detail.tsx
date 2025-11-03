@@ -75,8 +75,7 @@ const MemberForm = () => {
                                 value={member.name}
                                 onChange={handleChange}
                                 placeholder="氏名を入力"
-                                className="w-full border border-gray-200 rounded-lg 
-                                         px-4 py-3 focus:ring-2 focus:ring-green-400 outline-none"
+                                className="w-full border border-gray-200 rounded-lg px-4 py-3 focus:ring-2 focus:ring-green-400 outline-none"
                                 required
                             />
                         </div>
@@ -89,8 +88,7 @@ const MemberForm = () => {
                                 value={member.email}
                                 onChange={handleChange}
                                 placeholder="example@domain.com"
-                                className="w-full border border-gray-200 rounded-lg 
-                                         px-4 py-3 focus:ring-2 focus:ring-green-400 outline-none"
+                                className="w-full border border-gray-200 rounded-lg px-4 py-3 focus:ring-2 focus:ring-green-400 outline-none"
                                 required
                             />
                         </div>
@@ -101,8 +99,7 @@ const MemberForm = () => {
                                 name="role"
                                 value={member.role}
                                 onChange={handleChange}
-                                className="w-full border border-gray-200 rounded-lg 
-                                         px-4 py-3 focus:ring-2 focus:ring-green-400 outline-none"
+                                className="w-full border border-gray-200 rounded-lg px-4 py-3 focus:ring-2 focus:ring-green-400 outline-none"
                             >
                                 <option>スタッフ</option>
                                 <option>管理者</option>
@@ -115,8 +112,7 @@ const MemberForm = () => {
                                 name="status"
                                 value={member.status}
                                 onChange={handleChange}
-                                className="w-full border border-gray-200 rounded-lg 
-                                         px-4 py-3 focus:ring-2 focus:ring-green-400 outline-none"
+                                className="w-full border border-gray-200 rounded-lg px-4 py-3 focus:ring-2 focus:ring-green-400 outline-none"
                             >
                                 <option>アクティブ</option>
                                 <option>休止中</option>
@@ -127,16 +123,13 @@ const MemberForm = () => {
                             <button
                                 type="button"
                                 onClick={() => navigate("/members")}
-                                className="px-5 py-2 bg-gray-100 hover:bg-gray-200 
-                                         text-gray-600 rounded-lg font-medium"
+                                className="px-5 py-2 bg-gray-100 hover:bg-gray-200 text-gray-600 rounded-lg font-medium"
                             >
                                 キャンセル
                             </button>
                             <button
                                 type="submit"
-                                className="px-5 py-2 bg-green-500 hover:bg-green-600 
-                                         text-white rounded-lg font-medium 
-                                         flex items-center gap-2"
+                                className="px-5 py-2 bg-green-500 hover:bg-green-600 text-white rounded-lg font-medium flex items-center gap-2"
                             >
                                 <Save size={18} />
                                 {id ? "更新する" : "登録する"}
